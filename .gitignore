@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+dec/
+_pydeps/
+_tmp/
+_cache/
+extracted/
+decrypt.log
